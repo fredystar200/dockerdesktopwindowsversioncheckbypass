@@ -35,7 +35,7 @@ After Docker Desktop has been installed, you can restore your original registry 
 
 # Why does this exist?
 
-Some Windows installers—including certain versions of **Docker Desktop**—determine whether your computer is supported by reading Windows version information from the registry.
+Some Windows installers including certain versions of **Docker Desktop** determine whether your computer is supported by reading Windows version information from the registry.
 
 On some systems (for example):
 
